@@ -64,8 +64,7 @@ function blacklistCheck(targetUrl)
         catch { /* ignore */ }
     }
 
-    return 
-    {
+    return {
         safe: !(exact || domain),
         isPhishing: exact || domain,
         matchType: exact ? 'Exact URL' : (domain ? 'Domain Match' : 'None'),
