@@ -136,8 +136,7 @@ async function heuristicsCheck(cleanUrl)
 
         // -----------------------
 
-        return 
-        {
+        return {
             working: true,
             url: cleanUrl,
             riskScore,
@@ -148,8 +147,7 @@ async function heuristicsCheck(cleanUrl)
     
     catch (error) 
     {
-        return 
-        {
+        return {
             working: true,
             url: cleanUrl,
             error: 'Failed to run heuristics check.'
